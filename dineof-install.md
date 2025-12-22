@@ -76,8 +76,8 @@ make install
 ### HDF5
 
 Download the last version of the library from      
-🔗 [https://www.hdfgroup.org/downloads/hdf5/source-code/](https://www.hdfgroup.org/downloads/hdf5/source-code/)     
-(version 1.14.6 as of April 2025).
+🔗 [https://www.hdfgroup.org/download-hdf5/](https://www.hdfgroup.org/download-hdf5/)     
+(version 2.0.0 as of December 2025).
 Copy it (using `scp` or `rsync`) to the machine of your choice.
 
 ```bash
