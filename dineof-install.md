@@ -182,7 +182,6 @@ wget https://github.com/Unidata/netcdf-fortran/archive/refs/tags/v4.6.2.tar.gz
 tar xvf v4.6.2.tar.gz
 cd netcdf-fortran-4.6.2/
 export PATH=${NCDIR}/bin:$PATH
-export LD_LIBRARY_PATH=${NCDIR}/lib:${LD_LIBRARY_PATH}
 ```
 
 #### gfortran
