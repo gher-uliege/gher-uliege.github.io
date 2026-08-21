@@ -45,6 +45,7 @@ Geophysical Research 96:4891–4907. <https://doi.org/10.1029/90JC02387>
 Rixen M, Beckers J-M, Brankart J-M, Brasseur P (2000) A numerically
 efficient data analysis method with error map generation. Ocean
 Modelling 2:45–60. <https://doi.org/10.1016/S1463-5003(00)00009-3>
+
 ### Optimal interpolation
 
 Bretherton FP, Davis RE, Fandry C (1976) A technique for objective
@@ -94,6 +95,7 @@ SST data. Journal of Climate 11:2340–2350.
 
 Zhang H, Wang Y (2010) Kriging and cross-validation for massive spatial
 data. Environmetrics 21:290–304. <https://doi.org/10.1002/env.1023>
+
 ### Spline interpolation
 
 Craven P, Wahba G (1978) Smoothing noisy data with spline functions.
@@ -111,6 +113,7 @@ Mathematik 24:383–393
 Wahba G, Wendelberger J (1980) Some new mathematical methods for
 variational objective analysis using splines and cross validation.
 Monthly Weather Review 108:1122–1143
+
 ### Climatologies and applications
 
 Bhaskar TVSU, Jayaram C, Rao EPR (2012) Comparison between Argo-derived
