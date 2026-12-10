@@ -113,6 +113,19 @@ export CPP='icc -E'
 export CXXCPP='icpc -E'
 ```
 
+```bash
+export CC=mpiicc
+export CXX=mpiicpc
+export CFLAGS='-O3 -xHost -ip -no-prec-div -static-intel'
+export CXXFLAGS='-O3 -xHost -ip -no-prec-div -static-intel'
+export F77=mpiifort
+export FC=mpiifort
+export F90=mpiifort
+export FFLAGS='-O3 -xHost -ip -no-prec-div -static-intel'
+export CPP='mpiicc -E'
+export CXXCPP='mpiicpc -E'
+```
+
 __Note:__ the `-x` option tells the compiler which processor features it may target.     
 Check [CECI instructions](https://support.ceci-hpc.be/doc/_contents/UsingSoftwareAndLibraries/CompilingSoftwareFromSources/index.html#with-the-intel-compiler) for more details.
 
